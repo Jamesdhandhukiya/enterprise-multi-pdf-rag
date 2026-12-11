@@ -1,0 +1,5 @@
+2026-12-08 14:27:47,285 DEBUG    root            Loaded Command Group: ['gcloud', 'components']
+2026-12-08 14:27:47,288 DEBUG    root            Loaded Command Group: ['gcloud', 'components', 'post_process']
+2026-12-08 14:27:47,290 DEBUG    root            Running [gcloud.components.post-process] with arguments: []
+2026-12-08 14:27:52,387 DEBUG    root            Chosen display Format:none
+2026-12-08 14:27:52,388 INFO     root            Display format: "none"
